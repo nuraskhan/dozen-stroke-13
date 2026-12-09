@@ -10,7 +10,9 @@ Educational demo only, not a medical device.
 
 | File | Purpose |
 |---|---|
-| `app.py` | The Streamlit user interface |
+| `app.py` | The Streamlit app: widgets, prediction and SHAP values |
+| `ui.py` | The visual design: colour tokens, CSS and HTML blocks |
+| `.streamlit/config.toml` | Light and dark theme |
 | `stroke_model.py` | Custom transformers, the Pipeline, training and input helpers |
 | `train_model.py` | Refits the model and writes `model.joblib` |
 | `model.joblib` | Saved Pipeline, decision threshold and test metrics |
